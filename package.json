@@ -1,0 +1,39 @@
+{
+  "name": "emdash-markdown-import",
+  "version": "0.1.0",
+  "description": "Import Markdown files as editable EmDash drafts",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "dist",
+    "emdash-plugin.jsonc"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "default": "./dist/index.mjs"
+    },
+    "./sandbox": "./dist/plugin.mjs"
+  },
+  "engines": {
+    "node": ">=22.16"
+  },
+  "scripts": {
+    "build": "emdash-plugin build",
+    "bundle": "emdash-plugin bundle",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test"
+  },
+  "peerDependencies": {
+    "emdash": "^1.6.0"
+  },
+  "devDependencies": {
+    "@emdash-cms/blocks": "1.6.0",
+    "@emdash-cms/plugin-cli": "0.13.7",
+    "@types/js-yaml": "^4.0.9",
+    "js-yaml": "^4.1.1",
+    "marked": "^17.0.6",
+    "typescript": "^5.9.3"
+  },
+  "main": "./dist/index.mjs"
+}

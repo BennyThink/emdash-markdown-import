@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/@emdash-cms/plugin-cli/schemas/emdash-plugin.schema.json",
+  "slug": "markdown-import",
+  "publisher": "did:plc:ppnj5glruebsqmccxu7k226a",
+  "name": "Markdown Import",
+  "description": "Import Markdown into editable EmDash drafts with text placeholders for images.",
+  "repo": "https://github.com/BennyThink/emdash-markdown-import",
+  "license": "MIT",
+  "author": { "name": "BennyThink", "url": "https://github.com/BennyThink" },
+  "security": { "url": "https://github.com/BennyThink/emdash-markdown-import/security/advisories/new" },
+  "capabilities": ["schema:read", "content:write"],
+  "allowedHosts": [],
+  "storage": {},
+  "admin": {
+    "pages": [{ "path": "/import", "label": "Markdown 导入", "icon": "file-arrow-up" }]
+  }
+}
